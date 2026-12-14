@@ -44,4 +44,4 @@ pnpm run dev
 | `src/server-functions/` | Thin server functions for listing/getting workspaces, projects, and users |
 | `src/lib/` | Combobox option providers for the configurator |
 
-See [AGENTS.md](./AGENTS.md) for full coding guidelines and SDK usage notes.
+See [AGENTS.md](./AGENTS.md) for the decisions and vendor quirks to know before changing the code.
